@@ -4,7 +4,7 @@
 **Roll Number:** RU-25-10122
 
 ## Repository details
-**Repository name:** `Python-Practical-Aditya-Kumar-RU-25-10122`
+**Repository name:** `Python-Practical-Aishwarya-Sharma-RU-25-10122`
 
 This repository contains two practical programs from each of the five units, as required by the Python Programming Practical Assignment List.
 
